@@ -24,9 +24,13 @@ I'm a Computer Science undergraduate at the University of Colombo School of Comp
 
 ## 📊 GitHub Activity
 
-![GitHub Stats](https://github-readme-stats1-rdmk.vercel.app/api?username=RanduniMoksha&show_icons=true&theme=github_dark)
+<p align="center">
+  <img src="https://github-readme-stats1-rdmk.vercel.app/api?username=RanduniMoksha&show_icons=true&theme=github_dark" alt="GitHub Stats" />
+</p>
 
-![Top Languages](https://github-readme-stats1-rdmk.vercel.app/api/top-langs?username=RanduniMoksha&layout=compact&theme=github_dark)
+<p align="center">
+  <img src="https://github-readme-stats1-rdmk.vercel.app/api/top-langs?username=RanduniMoksha&layout=compact&theme=github_dark" alt="Top Languages" />
+</p>
 
 ---
 
