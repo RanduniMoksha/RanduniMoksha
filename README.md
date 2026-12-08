@@ -28,10 +28,3 @@ I'm a Computer Science undergraduate at the University of Colombo School of Comp
 
 ![Top Languages](https://github-readme-stats1-rdmk.vercel.app/api/top-langs?username=RanduniMoksha&layout=compact&theme=github_dark)
 ---
-
-## 🤝 Connect With Me
-
-- LinkedIn: [Randuni Moksha](https://www.linkedin.com/in/randunimoksha/)
-- GitHub: [RanduniMoksha](https://github.com/RanduniMoksha)
-
-⭐ Thanks for visiting my profile!
